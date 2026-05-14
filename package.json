@@ -1,0 +1,22 @@
+{
+  "name": "nistula-webhook-service",
+  "version": "1.0.0",
+  "description": "Webhook backend for guest message normalization and Claude-assisted reply drafting.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "supertest": "^7.1.1"
+  }
+}
